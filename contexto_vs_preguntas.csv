@@ -1,0 +1,169 @@
+contexto;pregunta;tipo;estadistico;pvalor
+¿Qué grado académico máximo tienes?;P1;kruskal;0.4285714285714259;0.8071177470053904
+¿Qué grado académico máximo tienes?;P2;kruskal;1.7678571428571415;0.41315660401027343
+¿Qué grado académico máximo tienes?;P3;kruskal;1.6530612244897855;0.4375647377002716
+¿Qué grado académico máximo tienes?;P4;kruskal;1.6530612244897855;0.4375647377002716
+¿Qué grado académico máximo tienes?;P5;kruskal;2.8285714285714234;0.24309919372964095
+¿Qué grado académico máximo tienes?;P6;kruskal;5.7857142857142785;0.05541765005839198
+¿Qué grado académico máximo tienes?;P7;kruskal;;
+¿Qué grado académico máximo tienes?;P8;kruskal;;
+¿Qué grado académico máximo tienes?;P9;kruskal;2.6666666666666674;0.26359713811572655
+¿Qué grado académico máximo tienes?;P10;kruskal;1.028571428571419;0.5979275332171723
+¿Qué grado académico máximo tienes?;P11;kruskal;0.7346938775510158;0.6925693242051993
+¿Qué grado académico máximo tienes?;P12;kruskal;0.9642857142857082;0.617458847057059
+¿Qué grado académico máximo tienes?;P13;kruskal;2.571428571428565;0.27645304662956516
+¿Qué grado académico máximo tienes?;P14;kruskal;2.8775510204081636;0.2372180519993286
+Género;P1;kruskal;0.2500000000000071;0.6170750774519689
+Género;P2;kruskal;3.3749999999999982;0.06619257972219367
+Género;P3;kruskal;0.4285714285714296;0.5126907602619228
+Género;P4;kruskal;0.4285714285714296;0.5126907602619228
+Género;P5;kruskal;2.2499999999999982;0.13361440253771625
+Género;P6;kruskal;0.09375000000000266;0.7594628653799302
+Género;P7;kruskal;;
+Género;P8;kruskal;;
+Género;P9;kruskal;0.285714285714286;0.5929800980174265
+Género;P10;kruskal;2.2499999999999982;0.13361440253771625
+Género;P11;kruskal;5.249999999999993;0.021946771003246966
+Género;P12;kruskal;0.5625000000000013;0.45325470475373575
+Género;P13;kruskal;0.09375000000000266;0.7594628653799302
+Género;P14;kruskal;0.9642857142857082;0.32610945202048763
+Tu rango de edad;P1;kruskal;2.3333333333333477;0.801358922207689
+Tu rango de edad;P2;kruskal;7.124999999999997;0.21150866312890865
+Tu rango de edad;P3;kruskal;6.142857142857139;0.2925654892792226
+Tu rango de edad;P4;kruskal;6.142857142857139;0.2925654892792226
+Tu rango de edad;P5;kruskal;2.9999999999999916;0.6999858358786288
+Tu rango de edad;P6;kruskal;7.124999999999997;0.21150866312890865
+Tu rango de edad;P7;kruskal;;
+Tu rango de edad;P8;kruskal;;
+Tu rango de edad;P9;kruskal;5.999999999999996;0.3062189184132793
+Tu rango de edad;P10;kruskal;2.9999999999999916;0.6999858358786288
+Tu rango de edad;P11;kruskal;4.714285714285714;0.45173412986209305
+Tu rango de edad;P12;kruskal;2.437499999999996;0.7858768602684522
+Tu rango de edad;P13;kruskal;2.7499999999999902;0.7384611787603726
+Tu rango de edad;P14;kruskal;3.999999999999991;0.5494159513527814
+¿Has jugado alguna vez con Playmobil?;P1;kruskal;0.11111111111111428;0.7388826803635237
+¿Has jugado alguna vez con Playmobil?;P2;kruskal;1.4999999999999938;0.2206713619198442
+¿Has jugado alguna vez con Playmobil?;P3;kruskal;0.4285714285714296;0.5126907602619228
+¿Has jugado alguna vez con Playmobil?;P4;kruskal;0.4285714285714296;0.5126907602619228
+¿Has jugado alguna vez con Playmobil?;P5;kruskal;1.0000000000000002;0.31731050786291115
+¿Has jugado alguna vez con Playmobil?;P6;kruskal;1.4999999999999938;0.2206713619198442
+¿Has jugado alguna vez con Playmobil?;P7;kruskal;;
+¿Has jugado alguna vez con Playmobil?;P8;kruskal;;
+¿Has jugado alguna vez con Playmobil?;P9;kruskal;1.9999999999999967;0.15729920705028144
+¿Has jugado alguna vez con Playmobil?;P10;kruskal;1.0000000000000002;0.31731050786291115
+¿Has jugado alguna vez con Playmobil?;P11;kruskal;0.4285714285714296;0.5126907602619228
+¿Has jugado alguna vez con Playmobil?;P12;kruskal;0.24999999999999245;0.6170750774519791
+¿Has jugado alguna vez con Playmobil?;P13;kruskal;1.4999999999999938;0.2206713619198442
+¿Has jugado alguna vez con Playmobil?;P14;kruskal;2.3333333333333215;0.12663045794761826
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P1;kruskal;0.11111111111111428;0.7388826803635237
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P2;kruskal;0.6666666666666661;0.4142161782425253
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P3;kruskal;0.4285714285714296;0.5126907602619228
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P4;kruskal;2.3333333333333215;0.12663045794761826
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P5;kruskal;1.0000000000000002;0.31731050786291115
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P6;kruskal;0.6666666666666661;0.4142161782425253
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P7;kruskal;;
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P8;kruskal;;
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P9;kruskal;0.49999999999999784;0.47950012218695415
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P10;kruskal;1.0000000000000002;0.31731050786291115
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P11;kruskal;0.4285714285714296;0.5126907602619228
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P12;kruskal;0.24999999999999245;0.6170750774519791
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P13;kruskal;1.4999999999999938;0.2206713619198442
+¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?;P14;kruskal;0.4285714285714296;0.5126907602619228
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P1;correlacion;0.7595493253598143;0.010813007327737038
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P2;correlacion;-0.01755196492081836;0.9616169029300278
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P3;correlacion;0.17825647782416662;0.6222198797523801
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P4;correlacion;-0.29083951644995604;0.4149278990020819
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P5;correlacion;-0.47292693843158257;0.16745761395748315
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P6;correlacion;0.24572750889145725;0.49376916189376013
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P7;correlacion;;
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P8;correlacion;;
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P9;correlacion;-0.5212860351426868;0.15009568048923203
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P10;correlacion;0.04299335803923475;0.9061256775553974
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P11;correlacion;0.2908395164499561;0.41492789900208155
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P12;correlacion;-0.06449003705885216;0.8595132946223076
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P13;correlacion;-0.10531178952491024;0.7721684341231134
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?;P14;correlacion;-0.2720756766789912;0.44696937223797834
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P1;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P2;correlacion;-0.5270462766947298;0.11749458266709473
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P3;correlacion;0.28171808490950556;0.4303660706194377
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P4;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P5;correlacion;-0.5163977794943223;0.12647490429798383
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P6;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P7;correlacion;;
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P8;correlacion;;
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P9;correlacion;0.21320071635561047;0.5817882345917442
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P10;correlacion;-0.5163977794943223;0.12647490429798383
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P11;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P12;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P13;correlacion;0.0;1.0
+Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).;P14;correlacion;-0.28171808490950556;0.4303660706194377
+Número de preguntas que consideraría ideal;P1;kruskal;0.6666666666666335;0.7165313105738012
+Número de preguntas que consideraría ideal;P2;kruskal;0.24999999999998757;0.8824969025846009
+Número de preguntas que consideraría ideal;P3;kruskal;1.1428571428571308;0.5647181220077626
+Número de preguntas que consideraría ideal;P4;kruskal;1.1428571428571308;0.5647181220077626
+Número de preguntas que consideraría ideal;P5;kruskal;0.0;1.0
+Número de preguntas que consideraría ideal;P6;kruskal;1.4999999999999938;0.47236655274101624
+Número de preguntas que consideraría ideal;P7;kruskal;;
+Número de preguntas que consideraría ideal;P8;kruskal;;
+Número de preguntas que consideraría ideal;P9;kruskal;0.6666666666666655;0.7165313105737896
+Número de preguntas que consideraría ideal;P10;kruskal;2.3999999999999932;0.30119421191220314
+Número de preguntas que consideraría ideal;P11;kruskal;1.1428571428571308;0.5647181220077626
+Número de preguntas que consideraría ideal;P12;kruskal;8.999999999999991;0.011108996538242353
+Número de preguntas que consideraría ideal;P13;kruskal;1.4999999999999938;0.47236655274101624
+Número de preguntas que consideraría ideal;P14;kruskal;1.1428571428571308;0.5647181220077626
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P1;correlacion;0.8498365855987976;0.0018482052482916714
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P2;correlacion;0.12009611535381534;0.7410461602417165
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P3;correlacion;0.1711841970043652;0.6363163232207849
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P4;correlacion;-0.4707565417620042;0.1696879117016862
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P5;correlacion;-0.3922322702763681;0.26225475040217827
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P6;correlacion;0.32025630761017426;0.36697799673854975
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P7;correlacion;;
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P8;correlacion;;
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P9;correlacion;-0.44721359549995815;0.22745281805976295
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P10;correlacion;0.3922322702763681;0.26225475040217827
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P11;correlacion;0.25677629550654774;0.4738947739895739
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P12;correlacion;-0.29417420270727607;0.40935004059439806
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P13;correlacion;0.12009611535381537;0.7410461602417165
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo);P14;correlacion;-0.1711841970043652;0.6363163232207849
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P1;correlacion;-0.5797409637607477;0.07897632477443908
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P2;correlacion;-0.4207613464305735;0.22595537426773973
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P3;correlacion;-0.2951896499889196;0.40765862760624355
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P4;correlacion;-0.014056649999472325;0.9692571530672033
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P5;correlacion;-0.19324698792024925;0.5927081511521776
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P6;correlacion;-0.5522492671901278;0.09786108753057794
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P7;correlacion;;
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P8;correlacion;;
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P9;correlacion;0.24282146558931603;0.5289936281086356
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P10;correlacion;0.06441566264008311;0.8596739694983351
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P11;correlacion;-0.40764284998469863;0.24227108962101665
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P12;correlacion;0.22545481924029082;0.5311307022247803
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P13;correlacion;-0.28927342567101927;0.417559756616596
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil);P14;correlacion;0.4357561499836433;0.20809440316775726
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P1;kruskal;0.6666666666666335;0.7165313105738012
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P2;kruskal;0.8749999999999956;0.6456485264278935
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P3;kruskal;0.4285714285714296;0.807117747005389
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P4;kruskal;2.571428571428555;0.27645304662956666
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P5;kruskal;1.1999999999999966;0.5488116360940274
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P6;kruskal;0.8749999999999956;0.6456485264278935
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P7;kruskal;;
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P8;kruskal;;
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P9;kruskal;;
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P10;kruskal;1.1999999999999966;0.5488116360940274
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P11;kruskal;0.4285714285714296;0.807117747005389
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P12;kruskal;4.31249999999999;0.11575840213626376
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P13;kruskal;1.4999999999999938;0.47236655274101624
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?;P14;kruskal;2.5714285714285663;0.27645304662956505
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P1;correlacion;-0.4561982055769084;0.18510437425180196
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P2;correlacion;0.5394599845970414;0.10754169312889779
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P3;correlacion;-0.27805515193053504;0.43663932834489233
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P4;correlacion;0.030895016881170592;0.932481621606587
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P5;correlacion;0.4247362603647078;0.22113861731100998
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P6;correlacion;-0.23119713625587485;0.520433386057134
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P7;correlacion;;
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P8;correlacion;;
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P9;correlacion;-0.175899386182573;0.6507719048836497
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P10;correlacion;0.047192917818300886;0.8969951061439799
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P11;correlacion;0.07208837272273133;0.8431236227591781
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P12;correlacion;-0.02359645890915041;0.9484114766552081
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P13;correlacion;0.44312784449042686;0.19962292377768354
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno);P14;correlacion;0.17507176232663324;0.6285542926760812

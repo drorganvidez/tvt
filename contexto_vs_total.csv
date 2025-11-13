@@ -1,0 +1,18 @@
+contexto,tipo_test,estadistico,pvalor
+¿Qué grado académico máximo tienes?,kruskal,2.6462264150943366,0.26630494753115547
+Género,kruskal,1.4327830188679191,0.23131078482604867
+Tu rango de edad,kruskal,8.009433962264152,0.15571646924317326
+¿Has jugado alguna vez con Playmobil?,kruskal,0.7861635220125789,0.37526271906520237
+"¿Alguna vez ha diseñado un producto o una configuración personalizados (por ejemplo, eligiendo piezas, colores o accesorios)?",kruskal,0.28301886792452896,0.594729336193591
+¿Qué nivel de conocimientos de SPL y variabilidad crees que posees?,correlacion,-0.28438133484564815,0.42583128224761657
+"Este test consiste en varias preguntas con 4 opciones, siendo solamente una de ellas la correcta. A continuación de mostramos una descripción acompñadas de imágenes y una pregunta final. En este caso, la opción correcta es la b) (la segunda). Asegúrate de marcarla.
+
+Como propietarios, hemos decidido vender distintos tipos de castillos: básico (1), medio (2) y completo (3). Además, damos también la posibilidad de agregar al castillo un dragón con jinete (4).
+
+Si agregamos el dragón con jinete, el número final de posibles sets que puedo ofrecer:",kruskal,,
+"Valoración de la duración de la prueba, en número de preguntas (1 muy corta - 5 muy larga).",correlacion,-0.3434014098717226,0.33130147033115565
+Número de preguntas que consideraría ideal,kruskal,0.07547169811320527,0.962967276012709
+Valoración del tiempo estimado para la prueba (1 muy corto - 5 muy largo),correlacion,-0.045385794181553356,0.9009228294568181
+¿Qué tan fácil o difícil te ha resultado realizar el test? (1 muy fácil - 10 muy difícil),correlacion,-0.5628930817610064,0.09024146126943691
+¿Cuál es el tiempo ideal que crees que debería durar la prueba?,kruskal,1.2594339622641484,0.5327425558677135
+Evaluación general del diseño del test (1 muy malo - 10 muy bueno),correlacion,0.2169811320754717,0.5470763181437087
